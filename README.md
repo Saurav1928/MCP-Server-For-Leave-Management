@@ -2,7 +2,7 @@
 
 [](https://opensource.org/licenses/MIT)
 
-A MongoDB-backed Leave Management System that integrates with Claude using the Multi-Command Protocol (MCP) framework. This project allows you to manage employee leave applications and data through natural language prompts within the Claude desktop application.
+A MongoDB-backed Leave Management System that integrates with Claude using the Model Context Protocol (MCP) framework. This project allows you to manage employee leave applications and data through natural language prompts within the Claude desktop application.
 
 ## 📝 Table of Contents
 
